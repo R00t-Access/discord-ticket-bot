@@ -14,7 +14,6 @@ The Lite edition is the full working bot. Pro is the deploy-ready package and ad
 
 - Dockerfile + docker-compose for one-command container deploys
 - Ready-made Railway (`railway.json`) and Render (`render.yaml`) deploy configs
-- Bundled SQLite / Postgres storage module (`utils/db.js`)
 - Step-by-step `QUICK-START.md` guide
 
 **[Get Ticket / Support Bot Pro — $15](https://rootbench.gumroad.com/l/qqcakl)**
