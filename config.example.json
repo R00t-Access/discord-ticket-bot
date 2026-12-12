@@ -1,0 +1,20 @@
+{
+  "embedColor": "#5865F2",
+  "staffRoleId": "",
+  "ticketCategoryId": "",
+  "panelTitle": "Need help?",
+  "panelDescription": "Click the button below to open a private support ticket. Our staff will be with you shortly.",
+  "panelButtonLabel": "Open Ticket",
+  "ticketNamePrefix": "ticket",
+  "messages": {
+    "opened": "Ticket created: {channel}",
+    "claimed": "Ticket claimed by {user}.",
+    "closed": "Ticket closed. A transcript was saved.",
+    "alreadyOpen": "You already have an open ticket: {channel}",
+    "notStaff": "Only staff can do that."
+  },
+  "features": {
+    "transcriptHtml": true,
+    "transcriptTxt": true
+  }
+}

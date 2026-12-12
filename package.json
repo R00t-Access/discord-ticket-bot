@@ -1,0 +1,29 @@
+{
+  "name": "discord-ticket-bot",
+  "version": "1.0.0",
+  "description": "Ready-to-deploy Discord ticket/support bot \u2014 panel, claim, close, transcripts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "check": "node --check index.js && node --check deploy-commands.js && node --check commands/ticket.js && node --check utils/ticketStore.js && node --check utils/transcript.js && node --check utils/config.js",
+    "test": "node --test test/ticketStore.test.js test/transcript.test.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "discord.js",
+    "ticket-bot",
+    "support-tickets",
+    "transcripts"
+  ],
+  "author": "Root",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^16.4.7"
+  }
+}
